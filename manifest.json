@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "injectDll": "client.dll",
   "supportedGameSha256": [
     "055ec5343d53bd427de54b06eca74937f0d348dbb0c5d71862edddcf45e2db66"
@@ -7,7 +7,7 @@
   "files": [
     {
       "path": "client.dll",
-      "sha256": "19dcd1e41e56170162445f904d6183a3a367ff55aa3d4ea548b66c504ce87612",
+      "sha256": "819d08fad27c70ab4105bd7c120289a5ea97313d995fd0006c390f46344ca9d5",
       "url": "https://exbotssites.github.io/tachomp/files/client.dll"
     }
   ]
